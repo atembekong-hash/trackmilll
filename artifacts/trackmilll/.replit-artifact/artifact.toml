@@ -1,0 +1,24 @@
+kind = "mobile"
+previewPath = "/"
+title = "trackmilll"
+description = "A calorie tracking mobile app where users log meals with calorie counts, set a daily calorie goal, and see daily progress and history at a glance. Data is stored on the device."
+version = "1.0.0"
+id = "artifacts/trackmilll"
+router = "expo-domain"
+
+[[services]]
+name = "expo"
+ensurePreviewReachable = "/status"
+paths = [ "/" ]
+localPort = 21054
+
+[services.development]
+run = "pnpm --filter @workspace/trackmilll run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/trackmilll", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/trackmilll", "run", "serve" ]
+
+[services.env]
+PORT = "21054"
+BASE_PATH = "/"

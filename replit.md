@@ -1,6 +1,6 @@
-# [Project name]
+# trackmilll
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A calorie tracking mobile app (Expo) where users log meals, set a daily calorie goal, and see daily progress and history — all stored on the device with AsyncStorage.
 
 ## Run & Operate
 
@@ -30,7 +30,11 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Today tab: calorie progress ring (remaining vs. goal), today's logged foods, floating + to add
+- Add food sheet: name, calories (with quick +chips), meal type (breakfast/lunch/dinner/snack)
+- Daily goal sheet: editable goal with presets (default 2000 kcal)
+- History tab: per-day totals vs. goal with progress bars
+- All data local via AsyncStorage (`trackmilll:entries`, `trackmilll:goal`) in `context/CaloriesContext.tsx` — no backend
 
 ## User preferences
 
